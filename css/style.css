@@ -95,3 +95,51 @@ body {
   margin-bottom: 6px;
   font-weight: bold;
 }
+
+.form input[type="text"],
+.form input[type="number"],
+.form input[type="email"],
+.form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid var(--cinza);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.linha {
+  display: flex;
+  gap: 16px;
+}
+
+.linha > div {
+  flex: 1;
+}
+
+.campo-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.campo-check label {
+  margin: 0;
+  font-weight: normal;
+}
+
+button {
+  padding: 12px 24px;
+  background-color: var(--deep-violet);
+  color: var(--branco);
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--purple);
+}
