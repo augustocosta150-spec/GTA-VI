@@ -72,3 +72,26 @@ body {
   color: var(--deep-violet);
 }
 
+.imagem-destaque {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.lista-info {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.lista-info li {
+  margin-bottom: 8px;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
