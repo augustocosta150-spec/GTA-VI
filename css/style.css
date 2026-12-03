@@ -143,3 +143,47 @@ button {
 button:hover {
   background-color: var(--purple);
 }
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--warm-yellow);
+  outline-offset: 2px;
+}
+
+.mensagem {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.mensagem.erro {
+  background-color: var(--coral);
+  color: var(--branco);
+}
+
+.mensagem.sucesso {
+  background-color: var(--warm-yellow);
+  color: var(--preto);
+}
+
+.resumo {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #F6F4FA;
+  border-left: 5px solid var(--deep-violet);
+}
+
+.resumo dt {
+  font-weight: bold;
+  color: var(--deep-violet);
+  margin-top: 8px;
+}
+
+.resumo dd {
+  margin: 0 0 8px 0;
+  font-weight: 700;
+  color: var(--texto);
+}
