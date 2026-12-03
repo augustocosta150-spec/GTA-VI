@@ -67,3 +67,36 @@ function validar(jogador) {
   if (jogador.horasLimpas === "") {
     throw new Error("Informe quantas horas por semana pretende jogar.");
   }
+
+  if (Number.isNaN(jogador.horas) || jogador.horas < 1 || jogador.horas > 168) {
+    throw new Error("As horas por semana devem ser um número entre 1 e 168.");
+  }
+
+  if (jogador.email === "") {
+    throw new Error("Informe seu e-mail.");
+  }
+
+  if (!jogador.email.includes("@") || !jogador.email.includes(".")) {
+    throw new Error("Informe um e-mail válido (exemplo: nome@email.com).");
+  }
+
+  if (jogador.plataforma === "") {
+    throw new Error("Selecione uma plataforma.");
+  }
+}
+
+function calcularCampanha(jogador) {
+  const duracaoEstimadaHoras = 60;
+  const semanasParaZerar = Math.ceil(duracaoEstimadaHoras / jogador.horas);
+
+  let statusClassificacao = "Apto para a classificação indicativa 18+.";
+  if (jogador.idade < 18) {
+    const anosRestantes = 18 - jogador.idade;
+    statusClassificacao = `Falta(m) ${anosRestantes} ano(s) para atingir a classificação 18+.`;
+  }
+
+  return {
+    semanasParaZerar: semanasParaZerar,
+    statusClassificacao: statusClassificacao
+  };
+}
