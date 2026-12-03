@@ -13,3 +13,38 @@
   --sombra: 0 4px 14px rgba(11, 29, 58, 0.15);
 }
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background-color: var(--magenta);
+  color: var(--texto);
+}
+
+.cabecalho {
+  text-align: center;
+  padding: 28px 16px 8px;
+  color: var(--branco);
+}
+
+.cabecalho h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--warm-yellow);
+}
+
+.cabecalho p {
+  margin: 8px 0 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
