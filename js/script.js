@@ -29,3 +29,41 @@ function capitalizar(texto) {
 
   return resultado.join(" ");
 }
+
+function tratar(dados) {
+  const idadeLimpa = dados.idadeTexto.trim();
+  const horasLimpas = dados.horasTexto.trim();
+
+  return {
+    codinome: capitalizar(dados.codinome),
+    nome: capitalizar(dados.nome),
+    idadeLimpa: idadeLimpa,
+    idade: idadeLimpa === "" ? NaN : Number(idadeLimpa),
+    horasLimpas: horasLimpas,
+    horas: horasLimpas === "" ? NaN : Number(horasLimpas),
+    email: dados.email.trim().toLowerCase(),
+    plataforma: dados.plataforma.trim(),
+    jaJogouGta: dados.jaJogouGta
+  };
+}
+
+function validar(jogador) {
+  if (jogador.codinome === "") {
+    throw new Error("Informe seu nickname/codinome.");
+  }
+
+  if (jogador.nome === "") {
+    throw new Error("Informe seu nome completo.");
+  }
+
+  if (jogador.idadeLimpa === "") {
+    throw new Error("Informe sua idade.");
+  }
+
+  if (!Number.isInteger(jogador.idade) || jogador.idade < 1 || jogador.idade > 120) {
+    throw new Error("A idade deve ser um número inteiro entre 1 e 120.");
+  }
+
+  if (jogador.horasLimpas === "") {
+    throw new Error("Informe quantas horas por semana pretende jogar.");
+  }
