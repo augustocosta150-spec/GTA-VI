@@ -187,3 +187,29 @@ button:focus-visible {
   font-weight: 700;
   color: var(--texto);
 }
+
+.rodape {
+  text-align: center;
+  padding: 16px;
+  color: var(--branco);
+  font-size: 0.9rem;
+}
+
+[hidden] {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .linha {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .cabecalho h1 {
+    font-size: 2rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
