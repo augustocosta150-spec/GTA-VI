@@ -9,7 +9,7 @@ Arquivos:
 - `index.html`: estrutura da página e formulário
 - `css/style.css`: estilo, cores e adaptação para celular
 - `js/script.js`: validação dos campos com try/catch e cálculo
-- `img/gta-vi.jpg`: imagem usada no site
+- `img/logo-gta6.webp`: imagem usada no site
 
 ## Regras do formulário
 - Os campos obrigatórios não podem ficar em branco.
@@ -26,4 +26,4 @@ Arquivos:
 - Depois dos erros, preenchi tudo certo: aceitou normalmente e calculou 6 semanas.
 
 ## Origem da imagem
-- `img/gta-vi.jpg`: baixada de [COLOCAR AQUI O NOME DO SITE E O LINK DA IMAGEM]
+- `gta-vi.jpg`: baixada de [COLOCAR AQUI O NOME DO SITE E O LINK DA IMAGEM]
