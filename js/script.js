@@ -100,3 +100,32 @@ function calcularCampanha(jogador) {
     statusClassificacao: statusClassificacao
   };
 }
+
+function mostrarMensagem(texto, tipo) {
+  caixaMensagem.textContent = texto;
+  caixaMensagem.className = `mensagem ${tipo}`;
+  caixaMensagem.hidden = false;
+}
+
+function mostrarResultado(jogador, calculo) {
+  caixaResumo.innerHTML = "";
+
+  const itens = [
+    ["Jogador", `${jogador.nome} (${jogador.codinome})`],
+    ["Plataforma", jogador.plataforma],
+    ["Experiência prévia", jogador.jaJogouGta ? "Veterano na franquia GTA" : "Primeiro GTA"],
+    ["Tempo estimado para zerar (60h)", `${calculo.semanasParaZerar} semana(s) jogando ${jogador.horas}h/semana`],
+    ["Classificação etária", calculo.statusClassificacao]
+  ];
+
+  for (const [titulo, valor] of itens) {
+    const dt = document.createElement("dt");
+    dt.textContent = titulo;
+    const dd = document.createElement("dd");
+    dd.textContent = valor;
+    caixaResumo.appendChild(dt);
+    caixaResumo.appendChild(dd);
+  }
+
+  caixaResumo.hidden = false;
+}
