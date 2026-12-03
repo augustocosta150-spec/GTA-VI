@@ -129,3 +129,22 @@ function mostrarResultado(jogador, calculo) {
 
   caixaResumo.hidden = false;
 }
+
+formulario.addEventListener("submit", function (evento) {
+  evento.preventDefault();
+
+  try {
+    const dadosBrutos = lerFormulario();
+    const jogador = tratar(dadosBrutos);
+
+    validar(jogador);
+
+    const calculo = calcularCampanha(jogador);
+    mostrarMensagem("Dados validados com sucesso! Confira sua estimativa abaixo:", "sucesso");
+    mostrarResultado(jogador, calculo);
+  } catch (erro) {
+
+    caixaResumo.hidden = true;
+    mostrarMensagem(erro.message, "erro");
+  }
+});
