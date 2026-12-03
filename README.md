@@ -25,5 +25,5 @@ Arquivos:
 - Testei um e-mail sem @: deu erro de e-mail inválido.
 - Depois dos erros, preenchi tudo certo: aceitou normalmente e calculou 6 semanas.
 
-## Origem da imagem
-- `gta-vi.jpg`: baixada de [COLOCAR AQUI O NOME DO SITE E O LINK DA IMAGEM]
+## Uso de IA
+Usei o Gemini para revisar e corrigir erros no meu HTML, CSS e JavaScript, além de ajudar na validação com try/catch e no ajuste para celular.
