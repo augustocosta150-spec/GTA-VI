@@ -48,3 +48,27 @@ body {
   margin: 0 auto;
   padding: 24px 20px;
 }
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.painel {
+  padding: 20px 24px;
+  border-radius: 12px;
+  background-color: var(--branco);
+  box-shadow: var(--sombra);
+}
+
+.largo {
+  grid-column: 1 / -1;
+}
+
+.painel h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: var(--deep-violet);
+}
+
